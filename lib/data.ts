@@ -22,11 +22,10 @@ export const translations = {
       { school: "Solicode Tangier", degree: "Full-Stack Web Development And Mobile", duration: "2025/09 - 2026/06", description: "Advanced training in modern web frameworks." },
       { school: "Miage Tangier", degree: "IT Development Technician", duration: "2022/09 - 2025/06", description: "Deep dive into Backend architecture, MVC patterns, and Database optimization." }
     ],
-    skills: ["Laravel", "PHP", "MySQL", "Next.js", "React", "Tailwind CSS", "JavaScript ES6", "Java", "Git"],
+    skills: ["Laravel", "PHP", "MySQL", "Next.js", "React", "Tailwind CSS", "TypeScript", "Node.js", "Express", "MongoDB", "Prisma", "Better Auth", "n8n", "JavaScript ES6", "Git", "Alpine.js"],
     experience: [
-      { company: "Coach Achraf (PFE)", role: "Full-Stack Web Developer", duration: "Feb 2026 - Jun 2026", description: "Designed and developed a complete digital fitness ecosystem, featuring a public landing page, interactive progress trackers for clients, and a dynamic admin dashboard for personalized training management." },
-      { company: "Freelance Developer", role: "Full-Stack Web Developer", duration: "Dec 2025 - Jan 2026", description: "Developed custom E-commerce platforms and responsive landing pages." },
-      { company: "Miage Tangier (PFE)", role: "Full-Stack Web Developer", duration: "Apr 2025 - Jun 2025", description: "Designed an internal School Management System module." }
+      { company: "IKSATECH (Internship)", role: "Full-Stack Web Developer", duration: "Jun 2026 - Present", description: "Full-Stack Web Developer Intern contributing to an AI-powered smart recruitment and matching platform. Built responsive, mobile-first user interfaces using Next.js, React, Tailwind CSS, and TypeScript. Developed scalable server-side microservices and automation workflows using Node.js, Express, MySQL with Prisma ORM, MongoDB Atlas, and n8n. Integrated secure user authentication and OAuth using Better Auth." },
+      { company: "Freelance Developer", role: "Full-Stack Web Developer", duration: "Dec 2025 - Jan 2026", description: "Developed custom E-commerce platforms and responsive landing pages." }
     ],
     projects: [
       {
@@ -73,6 +72,27 @@ export const translations = {
         links: { github: "https://github.com/BenTaleb-Mehdi/StockMaster-Pro/tree/develop/StockMaster-Pro", demo: "" },
         coverImage: "/images/projects/project-management-stock/pro1.png",
         gallery: ["/images/projects/project-management-stock/pro1.png", "/images/projects/project-management-stock/pro2.png","/images/projects/project-management-stock/pro3.png","/images/projects/project-management-stock/pro4.png","/images/projects/project-management-stock/pro5.png","/images/projects/project-management-stock/pro6.png","/images/projects/project-management-stock/pro7.png"]
+      },
+      {
+        title: "Website Coach",
+        shortDescription: "A modern, ultra-fluid showcase platform for a professional coach, powered by Next.js and Framer Motion.",
+        longDescription: "A high-end showcase website designed to optimize the online presence of a professional coach. Thanks to the Next.js architecture, the site benefits from peak performance and optimized SEO (SSG/SSR). The integration of Framer Motion brings smooth, immersive, and interactive animations that enrich the user experience, all structured with a modern and fully responsive design via Tailwind CSS.",
+        techStack: { 
+          Framework: ["Next.js", "React"], 
+          Frontend: ["Tailwind CSS", "Framer Motion", "JavaScript / TypeScript"] 
+        },
+        links: { 
+          github: "https://github.com/BenTaleb-Mehdi/Website-coach", 
+          demo: "https://saadbouharrat.vercel.app/" 
+        },
+        coverImage: "/images/projects/website-coach/pro1.png",
+        gallery: [
+          "/images/projects/website-coach/pro1.png", 
+          "/images/projects/website-coach/pro2.png",
+          "/images/projects/website-coach/pro3.png",
+          "/images/projects/website-coach/pro4.png",
+          "/images/projects/website-coach/pro5.png",
+        ]
       }
     ]
   },
@@ -99,11 +119,10 @@ export const translations = {
       { school: "Solicode Tanger", degree: "Développement Web Full-Stack et Mobile", duration: "2025/09 - 2026/06", description: "Formation avancée sur les frameworks web modernes." },
       { school: "Miage Tanger", degree: "Technicien en Développement Informatique", duration: "2022/09 - 2025/06", description: "Étude approfondie de l'architecture Backend, des modèles MVC et de l'optimisation des bases de données." }
     ],
-    skills: ["Laravel", "PHP", "MySQL", "Next.js", "React", "Tailwind CSS", "JavaScript ES6", "Java", "Git"],
+    skills: ["Laravel", "PHP", "MySQL", "Next.js", "React", "Tailwind CSS", "TypeScript", "Node.js", "Express", "MongoDB", "Prisma", "Better Auth", "n8n", "JavaScript ES6", "Git", "Alpine.js"],
     experience: [
-      { company: "Coach Achraf (PFE)", role: "Développeur Web Full-Stack", duration: "Fév 2026 - Juin 2026", description: "Conception et développement d'un écosystème de fitness numérique complet, comprenant une page de destination, des suivis interactifs pour les clients et un tableau de bord d'administration dynamique." },
-      { company: "Développeur Indépendant", role: "Développeur Web Full-Stack", duration: "Déc 2025 - Jan 2026", description: "Développement de plateformes E-commerce sur mesure et de landing pages responsives." },
-      { company: "Miage Tanger (PFE)", role: "Développeur Web Full-Stack", duration: "Avr 2025 - Juin 2025", description: "Conception d'un module interne de système de gestion scolaire." }
+      { company: "IKSATECH (Stage)", role: "Développeur Web Full-Stack", duration: "Juin 2026 - Présent", description: "Stagiaire Développeur Web Full-Stack contribuant à une plateforme intelligente de recrutement et de matching alimentée par l'IA. Conception d'interfaces responsives avec Next.js, React, Tailwind CSS et TypeScript. Développement de microservices backend évolutifs et de flux d'automatisation avec Node.js, Express, MySQL avec l'ORM Prisma, MongoDB Atlas et n8n. Intégration d'un système d'authentification sécurisé et OAuth via Better Auth." },
+      { company: "Développeur Indépendant", role: "Développeur Web Full-Stack", duration: "Déc 2025 - Jan 2026", description: "Développement de plateformes E-commerce sur mesure et de landing pages responsives." }
     ],
     projects: [
       {
@@ -150,8 +169,29 @@ export const translations = {
         links: { github: "https://github.com/BenTaleb-Mehdi/StockMaster-Pro/tree/develop/StockMaster-Pro", demo: "" },
         coverImage: "/images/projects/project-management-stock/pro1.png",
         gallery: ["/images/projects/project-management-stock/pro1.png", "/images/projects/project-management-stock/pro2.png","/images/projects/project-management-stock/pro3.png","/images/projects/project-management-stock/pro4.png","/images/projects/project-management-stock/pro5.png","/images/projects/project-management-stock/pro6.png","/images/projects/project-management-stock/pro7.png"]
-      }
-    ]
+      },
+      {
+        title: "Website Coach",
+        shortDescription: "Une plateforme vitrine moderne et ultra-fluide pour un coach professionnel, propulsée par Next.js et Framer Motion.",
+        longDescription: "Un site web vitrine haut de gamme conçu pour optimiser la présence en ligne d'un coach professionnel. Grâce à l'architecture de Next.js, le site bénéficie de performances de pointe et d'un SEO optimisé (SSG/SSR). L'intégration de Framer Motion apporte des animations fluides, immersives et interactives qui enrichissent l'expérience utilisateur, le tout structuré avec un design moderne et entièrement réactif via Tailwind CSS.",
+        techStack: { 
+          Framework: ["Next.js", "React"], 
+          Frontend: ["Tailwind CSS", "Framer Motion", "JavaScript / TypeScript"] 
+        },
+        links: { 
+          github: "https://github.com/BenTaleb-Mehdi/Website-coach", 
+          demo: "https://saadbouharrat.vercel.app/" 
+        },
+        coverImage: "/images/projects/website-coach/pro1.png",
+        gallery: [
+          "/images/projects/website-coach/pro1.png", 
+          "/images/projects/website-coach/pro2.png",
+          "/images/projects/website-coach/pro3.png",
+          "/images/projects/website-coach/pro4.png",
+          "/images/projects/website-coach/pro5.png",
+        ]
+    }
+  ]
   },
 
   es: {
@@ -176,11 +216,10 @@ export const translations = {
       { school: "Solicode Tánger", degree: "Desarrollo Web Full-Stack y Móvil", duration: "2025/09 - 2026/06", description: "Formación avanzada en frameworks web modernos." },
       { school: "Miage Tánger", degree: "Técnico en Desarrollo Informático", duration: "2022/09 - 2025/06", description: "Inmersión profunda en la arquitectura Backend, patrones MVC y optimización de bases de datos." }
     ],
-    skills: ["Laravel", "PHP", "MySQL", "Next.js", "React", "Tailwind CSS", "JavaScript ES6", "Java", "Git"],
+    skills: ["Laravel", "PHP", "MySQL", "Next.js", "React", "Tailwind CSS", "TypeScript", "Node.js", "Express", "MongoDB", "Prisma", "Better Auth", "n8n", "JavaScript ES6", "Git", "Alpine.js"],
     experience: [
-      { company: "Coach Achraf (PFE)", role: "Desarrollador Web Full-Stack", duration: "Feb 2026 - Jun 2026", description: "Diseñó y desarrolló un ecosistema digital de fitness completo, que presenta una página de destino, rastreadores de progreso interactivos para clientes y un panel de administración dinámico." },
-      { company: "Desarrollador Independiente", role: "Desarrollador Web Full-Stack", duration: "Dic 2025 - Ene 2026", description: "Desarrollo de plataformas de comercio electrónico personalizadas y landing pages responsivas." },
-      { company: "Miage Tánger (PFE)", role: "Desarrollador Web Full-Stack", duration: "Abr 2025 - Jun 2025", description: "Diseño de un módulo interno de sistema de gestión escolar." }
+      { company: "IKSATECH (Prácticas)", role: "Desarrollador Web Full-Stack", duration: "Jun 2026 - Presente", description: "Pasante de Desarrollo Web Full-Stack en una plataforma inteligente de reclutamiento impulsada por IA. Desarrollo de interfaces de usuario responsivas con Next.js, React, Tailwind CSS y TypeScript. Creación de microservicios backend escalables y flujos de trabajo automatizados con Node.js, Express, MySQL con Prisma ORM, MongoDB Atlas y n8n. Implementación de autenticación segura y OAuth a través de Better Auth." },
+      { company: "Desarrollador Independiente", role: "Desarrollador Web Full-Stack", duration: "Dic 2025 - Ene 2026", description: "Desarrollo de plataformas de comercio electrónico personalizadas y landing pages responsivas." }
     ],
     projects: [
       {
@@ -227,6 +266,27 @@ export const translations = {
         links: { github: "https://github.com/BenTaleb-Mehdi/StockMaster-Pro/tree/develop/StockMaster-Pro", demo: "" },
         coverImage: "/images/projects/project-management-stock/pro1.png",
         gallery: ["/images/projects/project-management-stock/pro1.png", "/images/projects/project-management-stock/pro2.png","/images/projects/project-management-stock/pro3.png","/images/projects/project-management-stock/pro4.png","/images/projects/project-management-stock/pro5.png","/images/projects/project-management-stock/pro6.png","/images/projects/project-management-stock/pro7.png"]
+      },
+      {
+        title: "Website Coach",
+        shortDescription: "Una plataforma de presentación moderna y ultrafluida para un entrenador profesional, impulsada por Next.js y Framer Motion.",
+        longDescription: "Un sitio web de presentación de alta gama diseñado para optimizar la presencia en línea de un entrenador profesional. Gracias a la arquitectura de Next.js, el sitio se beneficia de un rendimiento máximo y un SEO optimizado (SSG/SSR). La integración de Framer Motion aporta animaciones suaves, inmersivas e interactivas que enriquecen la experiencia del usuario, todo estructurado con un diseño moderno y completamente receptivo a través de Tailwind CSS.",
+        techStack: { 
+          Framework: ["Next.js", "React"], 
+          Frontend: ["Tailwind CSS", "Framer Motion", "JavaScript / TypeScript"] 
+        },
+        links: { 
+          github: "https://github.com/BenTaleb-Mehdi/Website-coach", 
+          demo: "https://saadbouharrat.vercel.app/" 
+        },
+        coverImage: "/images/projects/website-coach/pro1.png",
+        gallery: [
+          "/images/projects/website-coach/pro1.png", 
+          "/images/projects/website-coach/pro2.png",
+          "/images/projects/website-coach/pro3.png",
+          "/images/projects/website-coach/pro4.png",
+          "/images/projects/website-coach/pro5.png",
+        ]
       }
     ]
   }
