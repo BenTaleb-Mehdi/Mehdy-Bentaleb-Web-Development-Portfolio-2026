@@ -1,26 +1,42 @@
 "use client";
 import { useState } from "react";
 import * as D from "@radix-ui/react-dialog";
-import { Menu, X, User, Briefcase, Route, Sparkles, Mail, ArrowUpRight } from "lucide-react";
+import { Menu, X, User, Briefcase, Route, Sparkles, BookOpen, Mail, ArrowUpRight } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 const links = [
-  ["About", "#about", User], ["Work", "#work", Briefcase], ["Journey", "#journey", Route],
-  ["Skills", "#skills", Sparkles], ["Contact", "#contact", Mail],
+  ["About", "#about", User],
+  ["Work", "#work", Briefcase],
+  ["Journey", "#journey", Route],
+  ["Skills", "#skills", Sparkles],
+  ["Blog", "#blog", BookOpen],
+  ["Contact", "#contact", Mail],
 ] as const;
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-30 px-3 pt-3">
-      <nav className="mx-auto flex h-14 max-w-3xl items-center gap-1 rounded-full border border-border bg-background/75 pl-5 pr-2 text-sm shadow-lg shadow-primary/10 backdrop-blur-md">
-        <a href="#top" className="mr-auto font-bold">MB<span className="text-primary">.b</span></a>
-        {links.map(([label, href]) => (
-          <a key={href} href={href} className="hidden rounded-full px-3 py-2 hover:bg-secondary sm:block">{label}</a>
-        ))}
+    <header id="top" className="sticky top-0 z-30 px-3 pt-3 sm:px-6">
+      <nav className="mx-auto flex h-14 max-w-5xl items-center gap-1 rounded-full border border-border bg-background/80 pl-5 pr-2 text-sm shadow-lg shadow-primary/10 backdrop-blur-md">
+        <a href="#top" className="mr-auto font-bold tracking-tight">MB<span className="text-primary">.b</span></a>
+        <div className="hidden items-center gap-1 md:flex">
+          {links.map(([label, href]) => (
+            <a key={href} href={href} className="rounded-full px-3.5 py-2 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground">
+              {label}
+            </a>
+          ))}
+        </div>
+        <a
+          href="mailto:Mehdibentaleb548@gmail.com"
+          className="ml-2 hidden rounded-full bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground transition-opacity hover:opacity-90 lg:inline-flex"
+        >
+          Let’s talk
+        </a>
         <ThemeToggle />
         <D.Root open={open} onOpenChange={setOpen}>
-          <D.Trigger aria-label="Open menu" className="grid size-10 cursor-pointer place-items-center rounded-full bg-primary text-primary-foreground sm:hidden"><Menu size={18} /></D.Trigger>
+          <D.Trigger aria-label="Open menu" className="grid size-10 cursor-pointer place-items-center rounded-full bg-primary text-primary-foreground md:hidden">
+            <Menu size={18} />
+          </D.Trigger>
           <D.Portal>
             <D.Content aria-describedby={undefined} className="sheet fixed inset-0 z-50 flex flex-col overflow-y-auto bg-background px-6 pb-8 pt-4">
               <div className="flex items-center justify-between">
